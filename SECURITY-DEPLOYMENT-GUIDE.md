@@ -176,7 +176,7 @@ openssl rand -hex 32  # Para SESSION_SECRET
 # nginx.conf
 server {
     listen 443 ssl http2;
-    server_name command.blacksentinel.io;
+    server_name command.example.com;
 
     ssl_certificate /etc/ssl/certs/blacksentinel.crt;
     ssl_certificate_key /etc/ssl/private/blacksentinel.key;
@@ -210,7 +210,7 @@ SecRule REQUEST_URI "@detectXSS" "id:2,phase:1,deny,status:403"
 
 ```bash
 # Verificar salud del sistema
-curl https://command.blacksentinel.io/api/health
+curl https://command.example.com/api/health
 
 # Response esperado:
 {
@@ -334,7 +334,7 @@ kubectl logs -f deployment/blacksentinel-command -n blacksentinel
 kubectl exec -it postgres-0 -n blacksentinel -- pg_restore -d blacksentinel /backup/latest.dump
 
 # 4. Verificar integridad
-curl https://command.blacksentinel.io/api/health
+curl https://command.example.com/api/health
 
 # 5. Restaurar servicio
 kubectl scale deployment blacksentinel-command --replicas=3 -n blacksentinel
@@ -378,9 +378,9 @@ kubectl scale deployment blacksentinel-command --replicas=3 -n blacksentinel
 
 | Rol | Nombre | Contacto |
 |-----|--------|----------|
-| CISO | Security Team | security@blacksentinel.io |
-| SOC | SOC Team | soc@blacksentinel.io |
-| DevOps | Platform Team | platform@blacksentinel.io |
+| CISO | Security Team | security@example.com |
+| SOC | SOC Team | soc@example.com |
+| DevOps | Platform Team | platform@example.com |
 | Emergencias | 24/7 Hotline | +1-800-SECURITY |
 
 ---

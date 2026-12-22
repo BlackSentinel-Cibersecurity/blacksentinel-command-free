@@ -23,7 +23,7 @@
 - Quarterly business reviews
 
 **Getting Started:**
-1. Apply at https://blacksentinel.io/partners/reseller
+1. Apply at https://blacksentinel.tech/contact/
 2. Complete certification program
 3. Access partner portal
 4. Start selling
@@ -47,7 +47,7 @@
 - Marketing collaboration
 
 **Getting Started:**
-1. Apply at https://blacksentinel.io/partners/technology
+1. Apply at https://blacksentinel.tech/contact/
 2. Develop integration
 3. Complete certification
 4. Launch in marketplace
@@ -71,7 +71,7 @@
 - Customer success metrics
 
 **Getting Started:**
-1. Apply at https://blacksentinel.io/partners/consulting
+1. Apply at https://blacksentinel.tech/contact/
 2. Complete training
 3. Certification
 4. Start implementing
@@ -105,7 +105,7 @@
 
 ## Partner Portal
 
-Access the partner portal at: https://partners.blacksentinel.io
+Access the partner portal at: https://blacksentinel.tech
 
 ### Features
 - Deal registration
@@ -120,12 +120,12 @@ Access the partner portal at: https://partners.blacksentinel.io
 ## Contact
 
 ### Partner Team
-- **Email:** partners@blacksentinel.io
+- **Email:** https://blacksentinel.tech/contact/
 - **Phone:** +1-800-BLACK-PARTNER
-- **Web:** https://blacksentinel.io/partners
+- **Web:** https://blacksentinel.tech/contact/
 
 ### Support
-- **Email:** support@blacksentinel.io
+- **Email:** https://blacksentinel.tech/contact/
 - **Phone:** +1-800-BLACK-911
 
 ---

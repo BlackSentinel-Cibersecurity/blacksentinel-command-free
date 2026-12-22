@@ -286,16 +286,16 @@ For organizations with 500+ users:
 
 ### Free Trial
 
-1. Sign up at https://blacksentinel.io/trial
+1. Sign up at https://blacksentinel.tech/contact/
 2. No credit card required
 3. Full access for 30 days
 4. Dedicated onboarding specialist
 
 ### Sales Contact
 
-- **Email**: sales@blacksentinel.io
+- **Email**: https://blacksentinel.tech/contact/
 - **Phone**: +1-800-BLACK-911
-- **Web**: https://blacksentinel.io/contact
+- **Web**: https://blacksentinel.tech/contact/
 
 ### Partner Program
 

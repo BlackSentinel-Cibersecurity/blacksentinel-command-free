@@ -58,8 +58,8 @@ You should see all checks pass with green checkmarks.
 
 ### Application
 - **URL:** http://localhost:3000
-- **Username:** admin@blacksentinel.io
-- **Password:** admin
+- **Username:** `admin@blacksentinel.local` (or `ADMIN_EMAIL`)
+- **Password:** the `ADMIN_PASSWORD` that `./scripts/init-env.sh` writes to `.env`
 
 ### Grafana
 - **URL:** http://localhost:3001
@@ -165,15 +165,15 @@ docker-compose ps
 - [Deployment Guide](docs/DEPLOYMENT-GUIDE.md)
 - [Pricing & Licensing](docs/PRICING.md)
 - [Executive Summary](docs/EXECUTIVE-SUMMARY.md)
-- [Full Documentation](https://docs.blacksentinel.io)
+- [Full Documentation](https://blacksentinel.tech)
 
 ---
 
 ## Support
 
-- **Email:** support@blacksentinel.io
+- **Email:** https://blacksentinel.tech/contact/
 - **Phone:** +1-800-BLACK-911
-- **Documentation:** https://docs.blacksentinel.io
+- **Documentation:** https://blacksentinel.tech
 
 ---
 

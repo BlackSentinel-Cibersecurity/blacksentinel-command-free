@@ -748,13 +748,13 @@ export function generateKubernetesManifests(tier: TenantTier, mode: DeploymentMo
       spec: {
         tls: [
           {
-            hosts: ['command.blacksentinel.io'],
+            hosts: ['command.example.com'],
             secretName: 'blacksentinel-tls',
           },
         ],
         rules: [
           {
-            host: 'command.blacksentinel.io',
+            host: 'command.example.com',
             http: {
               paths: [
                 {

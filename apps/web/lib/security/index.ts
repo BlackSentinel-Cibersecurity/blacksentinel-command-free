@@ -4,6 +4,7 @@
 // ============================================================================
 
 import { NextRequest, NextResponse } from 'next/server';
+import { isAllowedOrigin } from './origin';
 import sanitizeHtmlLib from 'sanitize-html';
 
 // ============================================================================
@@ -270,12 +271,8 @@ export function validateRequest(
 
   // Validate origin
   const origin = request.headers.get('origin');
-  const allowedOrigins = [
-    'https://command.blacksentinel.io',
-    'https://api.blacksentinel.io',
-  ];
 
-  if (origin && !allowedOrigins.includes(origin)) {
+  if (origin && !isAllowedOrigin(origin, request.headers.get('host'))) {
     errors.push('Invalid origin');
   }
 

@@ -272,37 +272,37 @@
 - 30-day full access
 - No credit card required
 - Dedicated onboarding specialist
-- **Sign up:** https://blacksentinel.io/trial
+- **Sign up:** https://blacksentinel.tech/contact/
 
 ### 2. Personalized Demo
 - Custom demo for your organization
 - ROI analysis for your use case
 - Architecture review
-- **Schedule:** https://blacksentinel.io/demo
+- **Schedule:** https://blacksentinel.tech/contact/
 
 ### 3. Proof of Concept
 - 2-week pilot program
 - Your environment, your data
 - Success criteria defined upfront
-- **Contact:** sales@blacksentinel.io
+- **Contact:** https://blacksentinel.tech/contact/
 
 ---
 
 ## Contact Information
 
 ### Sales
-- **Email:** sales@blacksentinel.io
+- **Email:** https://blacksentinel.tech/contact/
 - **Phone:** +1-800-BLACK-SALES
-- **Web:** https://blacksentinel.io/contact
+- **Web:** https://blacksentinel.tech/contact/
 
 ### Support
-- **Email:** support@blacksentinel.io
+- **Email:** https://blacksentinel.tech/contact/
 - **Phone:** +1-800-BLACK-911
-- **Documentation:** https://docs.blacksentinel.io
+- **Documentation:** https://blacksentinel.tech
 
 ### Partnerships
-- **Email:** partners@blacksentinel.io
-- **Web:** https://blacksentinel.io/partners
+- **Email:** https://blacksentinel.tech/contact/
+- **Web:** https://blacksentinel.tech/contact/
 
 ---
 

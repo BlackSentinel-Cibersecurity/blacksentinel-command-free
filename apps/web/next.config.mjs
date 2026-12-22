@@ -21,12 +21,6 @@ const nextConfig = {
   // ============================================================================
   images: {
     formats: ['image/avif', 'image/webp'],
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: '*.blacksentinel.io',
-      },
-    ],
     minimumCacheTTL: 60 * 60 * 24 * 30, // 30 days
   },
 

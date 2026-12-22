@@ -29,14 +29,14 @@ export const metadata: Metadata = {
   authors: [{ name: 'BlackSentinel Security Inc.' }],
   creator: 'BlackSentinel Security Inc.',
   publisher: 'BlackSentinel Security Inc.',
-  metadataBase: new URL('https://command.blacksentinel.io'),
+  metadataBase: new URL(process.env.APP_URL || 'http://localhost:3000'),
   alternates: {
     canonical: '/',
   },
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://command.blacksentinel.io',
+    url: '/',
     siteName: 'BlackSentinel Command',
     title: 'BlackSentinel Command',
     description: 'Unified Cybersecurity Command Center - The Operating System for Enterprise Cybersecurity',

@@ -469,7 +469,7 @@ OIDC_CLIENT_ID=your-client-id
 OIDC_CLIENT_SECRET=your-client-secret
 
 # CORS
-CORS_ORIGIN=https://command.blacksentinel.io
+CORS_ORIGIN=https://command.example.com
 ```
 
 ### SSL/TLS Configuration
@@ -478,7 +478,7 @@ CORS_ORIGIN=https://command.blacksentinel.io
 # nginx.conf
 server {
     listen 443 ssl http2;
-    server_name command.blacksentinel.io;
+    server_name command.example.com;
 
     ssl_certificate /etc/ssl/certs/blacksentinel.crt;
     ssl_certificate_key /etc/ssl/private/blacksentinel.key;
@@ -591,8 +591,8 @@ deploy:
 
 ## Support
 
-- **Documentation**: https://docs.blacksentinel.io
-- **Support Email**: support@blacksentinel.io
+- **Documentation**: https://blacksentinel.tech
+- **Support Email**: https://blacksentinel.tech/contact/
 - **Emergency**: +1-800-BLACK-911
 
 ---
