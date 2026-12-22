@@ -168,10 +168,10 @@ spec:
   ingressClassName: nginx
   tls:
     - hosts:
-        - command.blacksentinel.io
+        - command.example.com
       secretName: blacksentinel-command-tls
   rules:
-    - host: command.blacksentinel.io
+    - host: command.example.com
       http:
         paths:
           - path: /

@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { isAllowedOrigin } from '@/lib/security/origin';
 import type { NextRequest } from 'next/server';
 
 // ============================================================================
@@ -62,7 +63,7 @@ const cspDirectives = [
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net",
   "img-src 'self' data: blob: https:",
   "font-src 'self' https://fonts.gstatic.com",
-  "connect-src 'self' https://api.blacksentinel.io wss://ws.blacksentinel.io",
+  "connect-src 'self'",
   "media-src 'self'",
   "object-src 'none'",
   "frame-src 'none'",
@@ -136,17 +137,13 @@ export function proxy(request: NextRequest) {
 
   // Free edition: /ai, /automation, /marketplace, and /analytics are
   // paid-plan only and are not included in this repository's source at
-  // all (not just gated behind a flag) — see blacksentinel.io.
+  // all (not just gated behind a flag) — see blacksentinel.tech.
 
   // CORS handling for API routes
   if (path.startsWith('/api/')) {
     const origin = request.headers.get('origin');
-    const allowedOrigins = [
-      'https://command.blacksentinel.io',
-      'https://api.blacksentinel.io',
-    ];
 
-    if (origin && !allowedOrigins.includes(origin)) {
+    if (origin && !isAllowedOrigin(origin, request.headers.get('host'))) {
       return new NextResponse('Forbidden', { status: 403 });
     }
 
@@ -155,7 +152,7 @@ export function proxy(request: NextRequest) {
       return new NextResponse(null, {
         status: 200,
         headers: {
-          'Access-Control-Allow-Origin': origin || '*',
+          ...(origin ? { 'Access-Control-Allow-Origin': origin, Vary: 'Origin' } : {}),
           'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, PATCH, OPTIONS',
           'Access-Control-Allow-Headers': 'Content-Type, Authorization, X-Request-ID',
           'Access-Control-Max-Age': '86400',

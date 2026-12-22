@@ -282,10 +282,10 @@ ts-node scripts/validate-license.ts licenses/tenant-123.license.json 100 10000
 
 ## Support
 
-- **Documentation:** https://docs.blacksentinel.io
-- **Email:** support@blacksentinel.io
+- **Documentation:** https://blacksentinel.tech
+- **Email:** https://blacksentinel.tech/contact/
 - **Phone:** +1-800-BLACK-911
-- **Sales:** sales@blacksentinel.io
+- **Sales:** https://blacksentinel.tech/contact/
 
 ---
 

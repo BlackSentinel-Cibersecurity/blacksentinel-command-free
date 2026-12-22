@@ -25,6 +25,8 @@ services:
       - JWT_REFRESH_SECRET=${JWT_REFRESH_SECRET:-}
       - ENCRYPTION_KEY=${ENCRYPTION_KEY:-}
       - ADMIN_PASSWORD=${ADMIN_PASSWORD:-}
+      # Only needed when the browser uses another address than this server's.
+      - CORS_ORIGIN=${CORS_ORIGIN:-}
       - DATABASE_URL=postgresql://blacksentinel:blacksentinel@postgres:5432/blacksentinel
       - REDIS_URL=redis://redis:6379
       - NEO4J_URI=bolt://neo4j:7687

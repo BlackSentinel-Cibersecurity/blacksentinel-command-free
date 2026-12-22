@@ -562,10 +562,10 @@ blacksentinel-command/
 
 ## CONTACT
 
-**Sales:** sales@blacksentinel.io
-**Support:** support@blacksentinel.io
+**Sales:** https://blacksentinel.tech/contact/
+**Support:** https://blacksentinel.tech/contact/
 **Phone:** +1-800-BLACK-911
-**Web:** https://blacksentinel.io
+**Web:** https://blacksentinel.tech
 
 ---
 
